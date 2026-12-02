@@ -12,7 +12,7 @@ export default function App() {
     { name: 'Осмос', price: '50 ₽ / мин' },
     { name: 'Воздух', price: '15 ₽ / мин' },
     { name: 'Пауза', price: '5 ₽ / мин' },
-    { name: 'Пылесос', price: '0 ₽ / мин' },
+    // { name: 'Пылесос', price: '0 ₽ / мин' },
     { name: 'Бесплатная пауза', price: '180 сек' },
   ]
 
